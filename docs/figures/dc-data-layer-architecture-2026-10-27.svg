@@ -1,0 +1,713 @@
+<?xml version="1.0" encoding="UTF-8" standalone="no"?>
+<svg
+   width="2000"
+   height="1125"
+   viewBox="0 0 2000 1125"
+   role="img"
+   aria-labelledby="dc-data-layer-title dc-data-layer-desc"
+   version="1.1"
+   id="svg75"
+   sodipodi:docname="dc-data-layer-architecture-2026-10-27.svg"
+   inkscape:version="1.4.4 (dcaf3e7, 2026-05-05)"
+   xmlns:inkscape="http://www.inkscape.org/namespaces/inkscape"
+   xmlns:sodipodi="http://sodipodi.sourceforge.net/DTD/sodipodi-0.dtd"
+   xmlns="http://www.w3.org/2000/svg"
+   xmlns:svg="http://www.w3.org/2000/svg">
+  <sodipodi:namedview
+     id="namedview75"
+     pagecolor="#ffffff"
+     bordercolor="#000000"
+     borderopacity="0.25"
+     inkscape:showpageshadow="2"
+     inkscape:pageopacity="0.0"
+     inkscape:pagecheckerboard="0"
+     inkscape:deskcolor="#d1d1d1"
+     inkscape:zoom="0.97675017"
+     inkscape:cx="534.4253"
+     inkscape:cy="527.25868"
+     inkscape:window-width="1084"
+     inkscape:window-height="1020"
+     inkscape:window-x="64"
+     inkscape:window-y="0"
+     inkscape:window-maximized="0"
+     inkscape:current-layer="svg75" />
+  <title
+     id="dc-data-layer-title">稷韧云图数据层架构</title>
+  <desc
+     id="dc-data-layer-desc">本地多源数据经接入、时空对齐与质量控制形成省级和县级版本化面板；省级 v3 与县级 v7 分别进入站点数据库，研究路径在样本切分后才拟合数据驱动的处理参数。</desc>
+  <defs
+     id="defs1">
+    <rect
+       x="372.10425"
+       y="41.988417"
+       width="92.664093"
+       height="50.675676"
+       id="rect76" />
+    <style
+       id="style1">
+      text { font-family: &quot;Microsoft YaHei&quot;, &quot;Noto Sans CJK SC&quot;, &quot;PingFang SC&quot;, Arial, sans-serif; fill: #20372c; }
+      .eyebrow { font-size: 18px; font-weight: 700; letter-spacing: 2px; fill: #5b7365; }
+      .title { font-size: 43px; font-weight: 700; letter-spacing: 1px; }
+      .subtitle { font-size: 22px; fill: #5d6f63; }
+      .step { font-size: 18px; font-weight: 700; letter-spacing: 1px; fill: #64816d; }
+      .card-title { font-size: 27px; font-weight: 700; }
+      .card-sub { font-size: 19px; fill: #64766b; }
+      .item { font-size: 22px; font-weight: 600; }
+      .item-sub { font-size: 18px; fill: #637468; }
+      .panel-title { font-size: 21px; font-weight: 700; }
+      .panel-sub { font-size: 17px; fill: #64766b; }
+      .db-title { font-size: 23px; font-weight: 700; }
+      .db-sub { font-size: 18px; fill: #5b6e61; }
+      .lane-label { font-size: 22px; font-weight: 700; fill: #397883; }
+      .research-title { font-size: 25px; font-weight: 700; }
+      .research-copy { font-size: 20px; fill: #526b64; }
+      .foot { font-size: 18px; fill: #637469; }
+      .foot-strong { font-size: 18px; font-weight: 700; fill: #365a47; }
+    </style>
+  </defs>
+  <rect
+     width="2000"
+     height="1125"
+     fill="#fbfcfa"
+     id="rect1"
+     x="-1.4478765"
+     y="-5.7915058" />
+  <text
+     x="1088.939"
+     y="108.41454"
+     class="title"
+     id="text3"
+     transform="scale(0.82616388,1.2104136)"
+     style="font-size:64px;stroke-width:11.9896">数据层架构</text>
+  <line
+     x1="64"
+     y1="174"
+     x2="1936"
+     y2="174"
+     stroke="#d5dfd5"
+     stroke-width="2"
+     id="line4" />
+  <text
+     x="64"
+     y="204"
+     class="step"
+     id="text5">01  多源输入</text>
+  <text
+     x="448"
+     y="204"
+     class="step"
+     id="text6">02  接入 · 对齐 · 质量控制</text>
+  <text
+     x="832"
+     y="204"
+     class="step"
+     id="text7">03  版本化标准面板</text>
+  <text
+     x="1326"
+     y="204"
+     class="step"
+     id="text8">04  站点服务快照</text>
+  <!-- Verified main-flow arrows are painted before nodes. -->
+  <path
+     d="M404 365 H439"
+     fill="none"
+     stroke="#557a65"
+     stroke-width="4"
+     id="path8" />
+  <path
+     d="M788 365 H823"
+     fill="none"
+     stroke="#557a65"
+     stroke-width="4"
+     id="path9" />
+  <path
+     d="M1282 365 H1317"
+     fill="none"
+     stroke="#557a65"
+     stroke-width="4"
+     id="path10" />
+  <polygon
+     points="439,365 427,358 427,372"
+     fill="#557a65"
+     id="polygon10" />
+  <polygon
+     points="823,365 811,358 811,372"
+     fill="#557a65"
+     id="polygon11" />
+  <polygon
+     points="1317,365 1305,358 1305,372"
+     fill="#557a65"
+     id="polygon12" />
+  <path
+     d="M618 520 V554"
+     fill="none"
+     stroke="#4d8992"
+     stroke-width="3"
+     id="path12" />
+  <polygon
+     points="618,554 611,542 625,542"
+     fill="#4d8992"
+     id="polygon13" />
+  <path
+     d="M1057 520 V674 H274 V741"
+     fill="none"
+     stroke="#4d8992"
+     stroke-width="3"
+     id="path13" />
+  <polygon
+     points="274,741 267,729 281,729"
+     fill="#4d8992"
+     id="polygon14" />
+  <!-- Source data -->
+  <rect
+     x="64"
+     y="220"
+     width="340"
+     height="300"
+     rx="14"
+     fill="#ffffff"
+     stroke="#b8cbbb"
+     stroke-width="2"
+     id="rect14" />
+  <rect
+     x="64"
+     y="220"
+     width="340"
+     height="9"
+     rx="4"
+     fill="#8bab83"
+     id="rect15" />
+  <text
+     x="88"
+     y="260"
+     class="card-title"
+     id="text15">原始与派生数据</text>
+  <line
+     x1="88"
+     y1="279"
+     x2="380"
+     y2="279"
+     stroke="#e1e9df"
+     stroke-width="2"
+     id="line15" />
+  <circle
+     cx="98"
+     cy="311"
+     r="6"
+     fill="#789a78"
+     id="circle15" />
+  <text
+     x="117"
+     y="317"
+     class="item"
+     id="text16">统计年鉴</text>
+  <text
+     x="117"
+     y="340"
+     class="item-sub"
+     id="text17">省级 / 县级产量与农业投入</text>
+  <line
+     x1="88"
+     y1="360"
+     x2="380"
+     y2="360"
+     stroke="#e9eeea"
+     stroke-width="2"
+     id="line17" />
+  <circle
+     cx="98"
+     cy="392"
+     r="6"
+     fill="#789a78"
+     id="circle17" />
+  <text
+     x="117"
+     y="398"
+     class="item"
+     id="text18">气候与干旱</text>
+  <text
+     x="117"
+     y="421"
+     class="item-sub"
+     id="text19">TerraClimate 月格网 · SPEI</text>
+  <line
+     x1="88"
+     y1="441"
+     x2="380"
+     y2="441"
+     stroke="#e9eeea"
+     stroke-width="2"
+     id="line19" />
+  <circle
+     cx="98"
+     cy="473"
+     r="6"
+     fill="#789a78"
+     id="circle19" />
+  <text
+     x="117"
+     y="479"
+     class="item"
+     id="text20">遥感与行政空间</text>
+  <text
+     x="117"
+     y="502"
+     class="item-sub"
+     id="text21">MODIS 月度派生 · 天地图 GIS</text>
+  <!-- ETL and quality gate -->
+  <rect
+     x="448"
+     y="220"
+     width="340"
+     height="300"
+     rx="14"
+     fill="#ffffff"
+     stroke="#b8cbbb"
+     stroke-width="2"
+     id="rect21" />
+  <rect
+     x="448"
+     y="220"
+     width="340"
+     height="9"
+     rx="4"
+     fill="#8bab83"
+     id="rect22" />
+  <text
+     x="472"
+     y="260"
+     class="card-title"
+     id="text22">时空数据整理</text>
+  <text
+     x="472"
+     y="288"
+     class="card-sub"
+     id="text23">对话方法链与现有 ETL 映射</text>
+  <line
+     x1="472"
+     y1="306"
+     x2="764"
+     y2="306"
+     stroke="#e1e9df"
+     stroke-width="2"
+     id="line23" />
+  <circle
+     cx="489"
+     cy="337"
+     r="15"
+     fill="#e8f0e8"
+     id="circle23" />
+  <text
+     x="489"
+     y="344"
+     text-anchor="middle"
+     font-size="18"
+     font-weight="700"
+     fill="#507b5f"
+     id="text24">1</text>
+  <text
+     x="517"
+     y="344"
+     class="item"
+     font-size="20"
+     id="text25">行政区 / 单位标准化</text>
+  <circle
+     cx="489"
+     cy="400"
+     r="15"
+     fill="#e8f0e8"
+     id="circle25" />
+  <text
+     x="489"
+     y="407"
+     text-anchor="middle"
+     font-size="18"
+     font-weight="700"
+     fill="#507b5f"
+     id="text26">2</text>
+  <text
+     x="517"
+     y="407"
+     class="item"
+     font-size="20"
+     id="text27">省年 / 县年时空对齐</text>
+  <circle
+     cx="489"
+     cy="463"
+     r="15"
+     fill="#e8f0e8"
+     id="circle27" />
+  <text
+     x="489"
+     y="470"
+     text-anchor="middle"
+     font-size="18"
+     font-weight="700"
+     fill="#507b5f"
+     id="text28">3</text>
+  <text
+     x="517"
+     y="470"
+     class="item"
+     font-size="20"
+     id="text29">覆盖率与版本核查</text>
+  <!-- Versioned panels. v3 and v4 have distinct destinations. -->
+  <rect
+     x="827.65637"
+     y="218.55212"
+     width="450"
+     height="300"
+     rx="14"
+     fill="#ffffff"
+     stroke="#9dbba5"
+     stroke-width="2.5"
+     id="rect29" />
+  <rect
+     x="939.44849"
+     y="389.44849"
+     width="214.47948"
+     height="57.209202"
+     rx="7.256824"
+     fill="#f1f6f0"
+     stroke="#c7d8c8"
+     stroke-width="0.896977"
+     id="rect38-2-5" />
+  <rect
+     x="943.66467"
+     y="310.04309"
+     width="214.47948"
+     height="57.209202"
+     rx="7.256824"
+     fill="#f1f6f0"
+     stroke="#c7d8c8"
+     stroke-width="0.896977"
+     id="rect38-2" />
+  <text
+     x="948.70142"
+     y="338.36594"
+     class="item"
+     font-size="20"
+     id="text25-4"
+     style="font-weight:600;font-size:22px;font-family:'Microsoft YaHei', 'Noto Sans CJK SC', 'PingFang SC', Arial, sans-serif;fill:#20372c">行政区 / 单位标准化</text>
+  <rect
+     x="826.03284"
+     y="216.50452"
+     width="450"
+     height="9"
+     rx="4"
+     fill="#6f987b"
+     id="rect30" />
+  <text
+     x="851.65637"
+     y="254.2085"
+     class="card-title"
+     id="text30">省级与县级面板</text>
+  <!-- Serving databases -->
+  <rect
+     x="1326"
+     y="220"
+     width="610"
+     height="300"
+     rx="14"
+     fill="#ffffff"
+     stroke="#b8cbbb"
+     stroke-width="2"
+     id="rect36" />
+  <rect
+     x="1326"
+     y="220"
+     width="610"
+     height="9"
+     rx="4"
+     fill="#8bab83"
+     id="rect37" />
+  <text
+     x="1350"
+     y="260"
+     class="card-title"
+     id="text37">SQLite 服务层</text>
+  <rect
+     x="1350"
+     y="309"
+     width="266"
+     height="129"
+     rx="9"
+     fill="#f1f6f0"
+     stroke="#c7d8c8"
+     stroke-width="1.5"
+     id="rect38" />
+  <text
+     x="1431.4282"
+     y="349.09521"
+     class="db-title"
+     id="text39">省级面板</text>
+  <rect
+     x="1632"
+     y="309"
+     width="280"
+     height="129"
+     rx="9"
+     fill="#e9f2ed"
+     stroke="#b5cfbf"
+     stroke-width="1.5"
+     id="rect41" />
+  <text
+     x="1727.7615"
+     y="352.16663"
+     class="db-title"
+     id="text42">县级面板</text>
+  <rect
+     x="1350"
+     y="454"
+     width="562"
+     height="45"
+     rx="7"
+     fill="#f7f9f6"
+     stroke="#d7e2d6"
+     stroke-width="1"
+     id="rect44" />
+  <text
+     x="1631"
+     y="484"
+     text-anchor="middle"
+     class="item"
+     id="text45">离线模型结果 → 仓储查询 → API / 站点</text>
+  <!-- Quality report is part of the shared method, not an audited local file. -->
+  <rect
+     x="448"
+     y="560"
+     width="340"
+     height="60"
+     rx="9"
+     fill="#f2f8f8"
+     stroke="#7fa9af"
+     stroke-width="2"
+     id="rect45" />
+  <text
+     x="468"
+     y="588"
+     class="item"
+     fill="#397883"
+     id="text46">质量报告</text>
+  <text
+     x="468"
+     y="610"
+     class="item-sub"
+     id="text47">缺失、覆盖与异常；统一产物待核对</text>
+  <!-- Method boundary from the shared conversation. -->
+  <text
+     x="64"
+     y="653"
+     class="lane-label"
+     id="text48">研究与建模路径</text>
+  <line
+     x1="64"
+     y1="730"
+     x2="1936"
+     y2="730"
+     stroke="#bdd5d6"
+     stroke-width="2"
+     id="line49" />
+  <path
+     d="M484 856 H521"
+     fill="none"
+     stroke="#4d8992"
+     stroke-width="3.5"
+     id="path49" />
+  <path
+     d="M950 856 H987"
+     fill="none"
+     stroke="#4d8992"
+     stroke-width="3.5"
+     id="path50" />
+  <path
+     d="M1416 856 H1453"
+     fill="none"
+     stroke="#4d8992"
+     stroke-width="3.5"
+     id="path51" />
+  <polygon
+     points="521,856 509,849 509,863"
+     fill="#4d8992"
+     id="polygon51" />
+  <polygon
+     points="987,856 975,849 975,863"
+     fill="#4d8992"
+     id="polygon52" />
+  <polygon
+     points="1453,856 1441,849 1441,863"
+     fill="#4d8992"
+     id="polygon53" />
+  <rect
+     x="64"
+     y="750"
+     width="420"
+     height="210"
+     rx="12"
+     fill="#f4f8f8"
+     stroke="#9dbec0"
+     stroke-width="2"
+     id="rect53" />
+  <text
+     x="88"
+     y="795"
+     class="research-title"
+     id="text53">目标与特征构造</text>
+  <line
+     x1="88"
+     y1="817"
+     x2="460"
+     y2="817"
+     stroke="#d3e3e3"
+     stroke-width="2"
+     id="line53" />
+  <text
+     x="88"
+     y="851"
+     class="research-copy"
+     id="text54">省级：目标与 11 维特征</text>
+  <text
+     x="88"
+     y="885"
+     class="research-copy"
+     id="text55">县级：log 产量 + 16 维气候</text>
+  <text
+     x="88"
+     y="919"
+     class="research-copy"
+     id="text56">保留目标真值的可得性标记</text>
+  <rect
+     x="530"
+     y="750"
+     width="420"
+     height="210"
+     rx="12"
+     fill="#f4f8f8"
+     stroke="#9dbec0"
+     stroke-width="2"
+     id="rect56" />
+  <text
+     x="554"
+     y="795"
+     class="research-title"
+     id="text57">样本筛选与切分</text>
+  <line
+     x1="554"
+     y1="817"
+     x2="926"
+     y2="817"
+     stroke="#d3e3e3"
+     stroke-width="2"
+     id="line57" />
+  <text
+     x="554"
+     y="851"
+     class="research-copy"
+     id="text58">先按目标覆盖定义有效样本</text>
+  <text
+     x="554"
+     y="885"
+     class="research-copy"
+     id="text59">再做空间 / 时间切分</text>
+  <text
+     x="554"
+     y="919"
+     class="research-copy"
+     id="text60">保存切分索引与数据版本</text>
+  <rect
+     x="996"
+     y="750"
+     width="420"
+     height="210"
+     rx="12"
+     fill="#eaf4f3"
+     stroke="#4d8992"
+     stroke-width="2.5"
+     id="rect60" />
+  <rect
+     x="996"
+     y="750"
+     width="420"
+     height="8"
+     rx="4"
+     fill="#4d8992"
+     id="rect61" />
+  <text
+     x="1020"
+     y="795"
+     class="research-title"
+     id="text61">训练集拟合处理参数</text>
+  <line
+     x1="1020"
+     y1="817"
+     x2="1392"
+     y2="817"
+     stroke="#c5dfdd"
+     stroke-width="2"
+     id="line61" />
+  <text
+     x="1020"
+     y="851"
+     class="research-copy"
+     id="text62">填补 / 缩放 / 编码仅用训练折拟合</text>
+  <text
+     x="1020"
+     y="885"
+     class="research-copy"
+     id="text63">验证与测试只复用已拟合参数</text>
+  <text
+     x="1020"
+     y="919"
+     class="research-copy"
+     id="text64">防止数据处理阶段的信息泄漏</text>
+  <rect
+     x="1462"
+     y="750"
+     width="474"
+     height="210"
+     rx="12"
+     fill="#f4f8f8"
+     stroke="#9dbec0"
+     stroke-width="2"
+     id="rect64" />
+  <text
+     x="1486"
+     y="795"
+     class="research-title"
+     id="text65">模型训练与评估</text>
+  <line
+     x1="1486"
+     y1="817"
+     x2="1912"
+     y2="817"
+     stroke="#d3e3e3"
+     stroke-width="2"
+     id="line65" />
+  <text
+     x="1486"
+     y="851"
+     class="research-copy"
+     id="text66">独立核对空间 / 时间外推</text>
+  <text
+     x="1486"
+     y="885"
+     class="research-copy"
+     id="text67">县级 XGBoost + SHAP</text>
+  <text
+     x="1486"
+     y="919"
+     class="research-copy"
+     id="text68">站点结果写入 county_model_out</text>
+  <line
+     x1="64"
+     y1="1002"
+     x2="1936"
+     y2="1002"
+     stroke="#d5dfd5"
+     stroke-width="2"
+     id="line68" />
+  <text
+     xml:space="preserve"
+     id="text76"
+     style="fill:#000000;writing-mode:lr-tb;text-orientation:auto;direction:ltr;white-space:pre;shape-inside:url(#rect76)" />
+</svg>

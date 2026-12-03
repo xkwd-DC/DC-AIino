@@ -1,0 +1,114 @@
+.validated {
+  width: min(100%, 1232px);
+  margin: 0 auto;
+  padding: var(--sp-6) clamp(16px, 3vw, 40px) var(--sp-7);
+  color: var(--text);
+}
+.validated .page-heading,
+.validated .section-title,
+.validated .sample-controls,
+.validated .actions {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: var(--sp-3);
+}
+.validated .page-heading { margin-bottom: var(--sp-5); }
+.validated h2, .validated h3 { font-family: var(--font-serif); line-height: 1.35; }
+.validated h2 { font-size: clamp(26px, 3vw, 36px); }
+.validated h3 { font-size: 21px; }
+.validated .page-heading p, .validated .section-title p, .validated .hint, .validated small {
+  color: var(--text-2);
+}
+.validated .page-heading p, .validated .section-title p { margin-top: var(--sp-2); }
+.validated .hint { margin: var(--sp-3) 0; }
+.validated .unit, .validated .reference-title a { font-size: 13px; color: var(--green-bright); }
+.validated .sample-controls {
+  justify-content: flex-start;
+  padding: var(--sp-3) 0;
+  border-block: 1px solid var(--border-strong);
+}
+.validated .sample-controls .export { margin-left: auto; }
+.validated .inline-control { display: inline-flex; align-items: center; gap: var(--sp-2); }
+.validated select, .validated input, .validated .action, .validated .primary {
+  min-height: 40px;
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-md);
+  padding: 7px 12px;
+  font: inherit;
+  line-height: 1.4;
+}
+.validated select, .validated input { color: var(--text); background: var(--bg); color-scheme: dark; }
+.validated input::placeholder { color: var(--text-3); }
+.validated .action, .validated .primary { display: inline-flex; align-items: center; justify-content: center; }
+.validated .action { background: var(--bg-2); color: var(--green-bright); }
+.validated .primary { background: var(--green-bright); color: var(--bg); border-color: var(--green-bright); font-weight: 650; }
+.validated .action:hover, .validated .primary:hover { border-color: var(--green); }
+.validated button:disabled { opacity: .55; cursor: default; }
+.validated .reference {
+  display: grid;
+  grid-template-columns: 1fr repeat(3, 1fr);
+  gap: var(--sp-4);
+  padding: var(--sp-5) 0;
+}
+.validated .reference-title, .validated .measure, .validated .row-label { display: flex; flex-direction: column; }
+.validated .reference-title { justify-content: center; align-items: flex-start; }
+.validated .reference-title strong { font-family: var(--font-serif); font-size: 18px; }
+.validated .reference-title a, .validated .notice a { text-decoration: underline; text-underline-offset: .2em; }
+.validated .measure { padding-left: var(--sp-4); border-left: 1px solid var(--border-strong); }
+.validated .measure b, .validated .comparison strong { font-size: clamp(21px, 2vw, 28px); }
+.validated .measure b, .validated .comparison strong, .validated .numeric, .validated td {
+  font-family: var(--font-mono);
+  font-variant-numeric: tabular-nums;
+}
+.validated .sheet {
+  padding: clamp(16px, 2.4vw, 28px);
+  margin-bottom: var(--sp-4);
+  background: var(--bg-2);
+  border: 1px solid var(--border-strong);
+  border-radius: var(--r-lg);
+}
+.validated .section-title { padding-bottom: var(--sp-4); border-bottom: 1px solid var(--border-strong); }
+.validated .contribution-row { display: grid; grid-template-columns: minmax(125px, 1fr) minmax(60px, 3fr) 80px; align-items: center; gap: var(--sp-4); padding: var(--sp-3) 0; }
+.validated .row-label strong { font-weight: 500; }
+.validated .diverging-track { position: relative; height: 20px; background: var(--bg-card); }
+.validated .diverging-track::after {
+  content: ''; position: absolute; left: 50%; height: 100%; border-left: 1px solid var(--text-3);
+}
+.validated .diverging-track i { position: absolute; left: 50%; top: 3px; height: 14px; background: var(--green); }
+.validated .diverging-track i.negative { left: auto; right: 50%; background: var(--red-bright); }
+.validated .numeric { text-align: right; }
+.validated .equation, .validated .notice { padding: var(--sp-3) var(--sp-4); margin: var(--sp-3) 0; background: var(--bg-card); border-left: 3px solid var(--green); }
+.validated .notice { border-color: var(--amber); color: var(--amber-bright); }
+.validated .actions { justify-content: flex-start; margin-top: var(--sp-4); }
+.validated .climate-fields, .validated .comparison { display: grid; grid-template-columns: repeat(3, minmax(0, 1fr)); gap: var(--sp-4); margin-top: var(--sp-5); }
+.validated .climate-field { display: grid; gap: var(--sp-2); align-content: start; }
+.validated .climate-fields input { width: 100%; }
+.validated .climate-fields input[type="range"] { min-height: 32px; padding: 0; accent-color: var(--green-bright); }
+.validated .comparison { border-top: 1px solid var(--border-strong); padding-top: var(--sp-4); }
+.validated .comparison small, .validated .comparison strong { display: block; }
+.validated .check-row, .validated .model-facts > div {
+  display: grid; grid-template-columns: minmax(92px, .8fr) 3fr; gap: var(--sp-4);
+  border-bottom: 1px solid var(--border); padding: var(--sp-4) 0;
+}
+.validated .check-row dt, .validated .model-facts dt { font-weight: 600; }
+.validated .check-row dd p, .validated .model-facts dd { color: var(--text-2); }
+.validated .okay { color: var(--green-bright); }
+.validated .attention { color: var(--amber-bright); }
+.validated code { font-family: var(--font-mono); overflow-wrap: anywhere; }
+.validated .table-scroll { overflow: auto; }
+.validated table { width: 100%; border-collapse: collapse; white-space: nowrap; }
+.validated th, .validated td { border-bottom: 1px solid var(--border-strong); text-align: right; padding: var(--sp-3); }
+.validated th:first-child { text-align: left; }
+.validated thead { color: var(--text-2); }
+.validated tbody th { font-weight: 500; }
+@media (max-width: 700px) {
+  .validated { padding-top: var(--sp-5); }
+  .validated .reference { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .validated .climate-fields { grid-template-columns: 1fr; }
+  .validated .contribution-row { grid-template-columns: minmax(85px, 1.2fr) minmax(50px, 1fr) 60px; gap: var(--sp-2); }
+  .validated .sample-controls .export { margin-left: 0; }
+  .validated .check-row, .validated .model-facts > div { grid-template-columns: 1fr; gap: var(--sp-1); }
+  .validated .comparison { grid-template-columns: 1fr; }
+}
